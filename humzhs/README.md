@@ -77,7 +77,9 @@ docker run -d -p 3000:3000 -v humzhs-data:/data \
 
 Put HTTPS in front (Caddy, Nginx, or the host’s TLS).
 
-**Static hosting (Netlify, Vercel, Cloudflare Pages):** only with the Supabase option above. Output folder: `dist`. Without a backend the form clearly reports that it was not sent.
+**Vercel:** create a Vercel project from this repo with **Root Directory = `humzhs`**. `vercel.json` sets the Vite build, output `dist` and the security headers. Add `VITE_SUPABASE_URL` and `VITE_SUPABASE_ANON_KEY` as environment variables (Production and Preview) and run `supabase/leads.sql` in that Supabase project. Leads then appear in Supabase → Table Editor → `leads`.
+
+**Other static hosting (Netlify, Cloudflare Pages):** only with the Supabase option above. Output folder: `dist`. Without a backend the form clearly reports that it was not sent.
 
 ## الاختبارات / Tests
 
