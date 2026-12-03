@@ -1,0 +1,27 @@
+{
+  "name": "humzhs-site",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "HUMZHS | همزة — Digital Business & AI Solutions website (React + Vite, Node lead API).",
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "build": "vite build",
+    "start": "node server.mjs",
+    "preview": "npm run build && npm start",
+    "test": "node --test test/*.test.mjs",
+    "test:e2e": "node test/e2e.mjs",
+    "leads": "node scripts/export-leads.mjs"
+  },
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "@fontsource/ibm-plex-sans-arabic": "^5.1.0",
+    "@supabase/supabase-js": "^2.45.4",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.1",
+    "vite": "^5.4.8"
+  }
+}
